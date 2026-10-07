@@ -1,0 +1,1266 @@
+# Copyright (C) 2026 Chris McCoy
+# This file is distributed under the same license as the Iso Pod theme.
+msgid ""
+msgstr ""
+"Project-Id-Version: Iso Pod 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/iso-pod\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-24T15:40:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: iso-pod\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/customizer.php:258
+msgid "Iso Pod"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/chrismccoy/iso-pod"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A media theme for photo galleries and video, drawn in a flat isometric style: periwinkle-to-royal-blue faces, violet accents and hard shadows cast down and to the left."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Chris McCoy"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://github.com/chrismccoy"
+msgstr ""
+
+#: 404.php:32
+msgid "Error 404"
+msgstr ""
+
+#: 404.php:36
+msgid "Page not found"
+msgstr ""
+
+#: 404.php:40
+msgid "Nothing lives at this address. Search below, or pick something from the recent posts."
+msgstr ""
+
+#: 404.php:51
+msgid "Recently published"
+msgstr ""
+
+#: category.php:23
+#, php-format
+msgid "In %s"
+msgstr ""
+
+#: category.php:26
+#: inc/customizer.php:450
+#: inc/template-functions.php:824
+#: tag.php:26
+msgid "Posts"
+msgstr ""
+
+#: comments.php:19
+msgid "Comments"
+msgstr ""
+
+#: comments.php:31
+msgid "Name *"
+msgstr ""
+
+#: comments.php:36
+msgid "Email *"
+msgstr ""
+
+#: comments.php:41
+msgid "Website"
+msgstr ""
+
+#: comments.php:47
+msgid "Save my name, email and site in this browser"
+msgstr ""
+
+#: comments.php:58
+#: comments.php:84
+msgid "Post comment"
+msgstr ""
+
+#: comments.php:61
+msgid "Commenting as guest"
+msgstr ""
+
+#: comments.php:63
+msgid "Log in"
+msgstr ""
+
+#: comments.php:67
+msgid "Your email is never published."
+msgstr ""
+
+#: comments.php:72
+msgid "Logged in as"
+msgstr ""
+
+#: comments.php:76
+msgid "Log out"
+msgstr ""
+
+#: comments.php:81
+msgid "Comment"
+msgstr ""
+
+#: comments.php:82
+msgid "Say something&hellip;"
+msgstr ""
+
+#: comments.php:91
+#: inc/rest.php:383
+msgid "Comments are closed for this post."
+msgstr ""
+
+#: comments.php:127
+msgid "Comment pagination"
+msgstr ""
+
+#: comments.php:130
+msgid "Comment navigation"
+msgstr ""
+
+#: footer.php:24
+#, php-format
+msgid "&copy; %1$s %2$s"
+msgstr ""
+
+#: footer.php:33
+#: inc/setup.php:51
+msgid "Footer"
+msgstr ""
+
+#: footer.php:42
+msgid "RSS"
+msgstr ""
+
+#: footer.php:52
+msgid "Scroll back to top"
+msgstr ""
+
+#: header.php:21
+msgid "Skip to main content"
+msgstr ""
+
+#: header.php:30
+msgid "Sidebar"
+msgstr ""
+
+#: inc/customizer.php:97
+msgid "- None -"
+msgstr ""
+
+#: inc/customizer.php:107
+#, php-format
+msgid "%1$s - %2$s"
+msgstr ""
+
+#: inc/customizer.php:122
+#, php-format
+msgid "%s - sponsor"
+msgstr ""
+
+#: inc/customizer.php:138
+#, php-format
+msgid "%s - size"
+msgstr ""
+
+#: inc/customizer.php:142
+#: inc/sponsors.php:491
+msgid "Large - badge and copy opposite the button"
+msgstr ""
+
+#: inc/customizer.php:143
+#: inc/sponsors.php:492
+msgid "Small - compact row"
+msgstr ""
+
+#: inc/customizer.php:158
+#, php-format
+msgid "%s - show on"
+msgstr ""
+
+#: inc/customizer.php:159
+msgid "Archives covers category, tag, date, author and search views."
+msgstr ""
+
+#: inc/customizer.php:163
+msgid "Home and archives"
+msgstr ""
+
+#: inc/customizer.php:164
+msgid "Home only"
+msgstr ""
+
+#: inc/customizer.php:165
+msgid "Archives only"
+msgstr ""
+
+#: inc/customizer.php:179
+#, php-format
+msgid "%s - keep on paginated home pages"
+msgstr ""
+
+#: inc/customizer.php:180
+msgid "Unchecked, the block shows on page 1 of the home feed only."
+msgstr ""
+
+#: inc/customizer.php:195
+#, php-format
+msgid "%s - keep on paginated archive pages"
+msgstr ""
+
+#: inc/customizer.php:196
+msgid "Unchecked, the block shows on page 1 of each archive only."
+msgstr ""
+
+#: inc/customizer.php:216
+#, php-format
+msgid "%s - placement"
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "Placing the block between rows splits the grid, which leaves a gap in the last row of each run unless the card count divides evenly at every screen width."
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "End of the feed, above pagination"
+msgstr ""
+
+#: inc/customizer.php:222
+msgid "End of the feed, below pagination"
+msgstr ""
+
+#: inc/customizer.php:223
+msgid "Between rows of cards"
+msgstr ""
+
+#: inc/customizer.php:237
+#, php-format
+msgid "%s - show after every N cards"
+msgstr ""
+
+#: inc/customizer.php:238
+msgid "Only used by the between-rows placement. Set it to the number of columns in your grid so the block lands at the end of a row."
+msgstr ""
+
+#: inc/customizer.php:260
+msgid "Every setting the theme adds, in one place."
+msgstr ""
+
+#: inc/customizer.php:267
+msgid "Site Mode"
+msgstr ""
+
+#: inc/customizer.php:270
+msgid "Switches the whole site between photo galleries and video. Cards, archives, single posts and the categories page all follow this setting."
+msgstr ""
+
+#: inc/customizer.php:282
+msgid "Mode"
+msgstr ""
+
+#: inc/customizer.php:286
+msgid "Gallery - portrait photo sets"
+msgstr ""
+
+#: inc/customizer.php:287
+msgid "Video - widescreen player"
+msgstr ""
+
+#: inc/customizer.php:295
+msgid "Home Hero"
+msgstr ""
+
+#: inc/customizer.php:309
+msgid "Enable comments"
+msgstr ""
+
+#: inc/customizer.php:310
+msgid "Off closes comments across the site and stops the comment scripts and REST route from loading. Existing comments stay in the database."
+msgstr ""
+
+#: inc/customizer.php:325
+msgid "Show home hero"
+msgstr ""
+
+#: inc/customizer.php:326
+msgid "The status line, large title and tagline above the home feed."
+msgstr ""
+
+#: inc/customizer.php:340
+msgid "Show on paginated pages"
+msgstr ""
+
+#: inc/customizer.php:341
+msgid "Uncheck to show the hero on the first page only, so pages 2 and up open straight onto the cards."
+msgstr ""
+
+#: inc/customizer.php:355
+msgid "Title - plain word"
+msgstr ""
+
+#: inc/customizer.php:356
+msgid "First half of the hero title, shown in white. Leave both title fields empty to split the site name on its first space."
+msgstr ""
+
+#: inc/customizer.php:370
+msgid "Title - gradient word"
+msgstr ""
+
+#: inc/customizer.php:371
+msgid "Second half of the hero title, shown in the cyan to pink gradient."
+msgstr ""
+
+#: inc/customizer.php:385
+msgid "Hero description"
+msgstr ""
+
+#: inc/customizer.php:386
+msgid "Line under the hero title. Leave it empty to reuse the site tagline, which is also what sits beside the logo."
+msgstr ""
+
+#: inc/customizer.php:396
+#: index.php:25
+msgid "Live index"
+msgstr ""
+
+#: inc/customizer.php:400
+msgid "Status line"
+msgstr ""
+
+#: inc/customizer.php:401
+msgid "Small cyan line above the title. Leave it empty to drop the text."
+msgstr ""
+
+#: inc/customizer.php:415
+msgid "Show page counter"
+msgstr ""
+
+#: inc/customizer.php:416
+msgid "Appends \"Page 1 of 3\" to the status line. Hidden automatically when there is only one page."
+msgstr ""
+
+#: inc/customizer.php:425
+msgid "Headings and Footer"
+msgstr ""
+
+#: inc/customizer.php:435
+#: inc/template-functions.php:817
+msgid "Recommended"
+msgstr ""
+
+#: inc/customizer.php:439
+msgid "Home feed heading"
+msgstr ""
+
+#: inc/customizer.php:440
+msgid "Shown above the cards on the home page. Leave it empty to drop the heading."
+msgstr ""
+
+#: inc/customizer.php:454
+msgid "Archive feed heading"
+msgstr ""
+
+#: inc/customizer.php:455
+msgid "Shown above the cards on date and author archives. Leave it empty to drop the heading."
+msgstr ""
+
+#: inc/customizer.php:469
+msgid "Footer line"
+msgstr ""
+
+#: inc/customizer.php:478
+msgid "Sponsors - Feed"
+msgstr ""
+
+#: inc/customizer.php:481
+msgid "The two blocks that run with the card grid on the home page and on archives. Each slot runs one of the sponsors written under Sponsors in the admin menu."
+msgstr ""
+
+#: inc/customizer.php:488
+msgid "Sponsors - Single Post"
+msgstr ""
+
+#: inc/customizer.php:491
+msgid "The two blocks on a single post. A post can name a different sponsor for either slot from its own editor screen."
+msgstr ""
+
+#: inc/customizer.php:498
+msgid "Sponsors - Sizes"
+msgstr ""
+
+#: inc/customizer.php:501
+msgid "Layout for each of the four sponsor slots. Large puts the badge and copy opposite the button; small keeps it to a single compact row."
+msgstr ""
+
+#: inc/enqueue.php:273
+msgid "Could not save your like. Please try again."
+msgstr ""
+
+#: inc/enqueue.php:296
+msgid "Posting&hellip;"
+msgstr ""
+
+#: inc/enqueue.php:297
+#: inc/rest.php:429
+msgid "Comment posted."
+msgstr ""
+
+#: inc/enqueue.php:298
+msgid "Comment could not be posted. Please try again."
+msgstr ""
+
+#: inc/enqueue.php:321
+#: template-parts/video-player.php:67
+#: template-parts/video-player.php:86
+msgid "Play"
+msgstr ""
+
+#: inc/enqueue.php:322
+msgid "Pause"
+msgstr ""
+
+#: inc/enqueue.php:323
+#: template-parts/video-player.php:90
+msgid "Mute"
+msgstr ""
+
+#: inc/enqueue.php:324
+msgid "Unmute"
+msgstr ""
+
+#: inc/enqueue.php:325
+#: template-parts/video-player.php:98
+msgid "Fullscreen"
+msgstr ""
+
+#: inc/enqueue.php:326
+msgid "Exit fullscreen"
+msgstr ""
+
+#: inc/enqueue.php:327
+#, php-format
+msgid "%s% played"
+msgstr ""
+
+#: inc/enqueue.php:328
+#, php-format
+msgid "%1$s of %2$s - %3$s% watched"
+msgstr ""
+
+#: inc/enqueue.php:351
+msgid "Building&hellip;"
+msgstr ""
+
+#: inc/enqueue.php:352
+#: template-parts/gallery-shell.php:45
+msgid "Download ZIP"
+msgstr ""
+
+#: inc/enqueue.php:353
+msgid "The archive could not be built."
+msgstr ""
+
+#: inc/enqueue.php:467
+#: inc/icon-picker.php:208
+msgid "Choose an icon"
+msgstr ""
+
+#: inc/enqueue.php:468
+#: inc/icon-picker.php:215
+msgid "Search icons"
+msgstr ""
+
+#: inc/enqueue.php:469
+#: inc/icon-picker.php:57
+msgid "Clear"
+msgstr ""
+
+#: inc/enqueue.php:470
+#: inc/icon-picker.php:210
+msgid "Close"
+msgstr ""
+
+#: inc/enqueue.php:471
+#: inc/icon-picker.php:220
+msgid "No icons match that search."
+msgstr ""
+
+#: inc/enqueue.php:472
+msgid "All"
+msgstr ""
+
+#: inc/gallery-zip.php:51
+msgid "This server cannot build ZIP archives."
+msgstr ""
+
+#: inc/gallery-zip.php:60
+msgid "This gallery has no images to download."
+msgstr ""
+
+#: inc/gallery-zip.php:77
+#, php-format
+msgid "This gallery is larger than the %s download limit."
+msgstr ""
+
+#: inc/gallery-zip.php:103
+msgid "This archive is already being prepared. Try again shortly."
+msgstr ""
+
+#: inc/gallery-zip.php:114
+msgid "The archive directory could not be created."
+msgstr ""
+
+#: inc/gallery-zip.php:136
+msgid "The archive could not be opened for writing."
+msgstr ""
+
+#: inc/gallery-zip.php:171
+msgid "None of the gallery images could be read from disk."
+msgstr ""
+
+#: inc/gallery-zip.php:181
+msgid "The archive could not be finished. Please try again."
+msgstr ""
+
+#: inc/gallery-zip.php:191
+msgid "The finished archive could not be put in place."
+msgstr ""
+
+#: inc/gallery-zip.php:297
+msgid "Iso Pod: the PHP zip extension is not available, so gallery ZIP downloads are hidden. Ask your host to enable it to switch the feature on."
+msgstr ""
+
+#: inc/icon-picker.php:51
+msgid "No icon selected"
+msgstr ""
+
+#: inc/icon-picker.php:54
+msgid "Pick"
+msgstr ""
+
+#: inc/icon-picker.php:71
+#: inc/icon-picker.php:127
+#: inc/icon-picker.php:142
+msgid "Font Awesome icon"
+msgstr ""
+
+#: inc/icon-picker.php:129
+#: inc/icon-picker.php:153
+msgid "Shown beside this category in the sidebar, on card badges and in breadcrumbs."
+msgstr ""
+
+#: inc/icon-picker.php:216
+msgid "Search icons&hellip;"
+msgstr ""
+
+#: inc/icon-picker.php:246
+msgid "Automatic (follows position)"
+msgstr ""
+
+#: inc/icon-picker.php:247
+#: inc/term-meta.php:152
+msgid "Blue"
+msgstr ""
+
+#: inc/icon-picker.php:248
+#: inc/term-meta.php:151
+msgid "Violet"
+msgstr ""
+
+#: inc/icon-picker.php:249
+#: inc/term-meta.php:150
+msgid "Navy"
+msgstr ""
+
+#: inc/icon-picker.php:250
+#: inc/term-meta.php:154
+msgid "Lilac"
+msgstr ""
+
+#: inc/icon-picker.php:251
+msgid "Periwinkle"
+msgstr ""
+
+#: inc/icon-picker.php:252
+#: inc/term-meta.php:153
+msgid "Mist"
+msgstr ""
+
+#: inc/icon-picker.php:253
+msgid "Outline only"
+msgstr ""
+
+#: inc/icon-picker.php:283
+msgid "Pill colour"
+msgstr ""
+
+#: inc/icon-picker.php:300
+msgid "Applies to the Header - Filter Pills location only."
+msgstr ""
+
+#: inc/maintenance.php:191
+msgid "Every five minutes (Iso Pod)"
+msgstr ""
+
+#: inc/rest.php:213
+msgid "This request did not come from this site."
+msgstr ""
+
+#: inc/rest.php:227
+msgid "Too many requests. Please slow down."
+msgstr ""
+
+#: inc/rest.php:311
+#: inc/rest.php:331
+msgid "Post not found."
+msgstr ""
+
+#: inc/rest.php:352
+msgid "Gallery not found."
+msgstr ""
+
+#: inc/rest.php:356
+msgid "This gallery is password protected."
+msgstr ""
+
+#: inc/rest.php:430
+msgid "Comment received and awaiting moderation."
+msgstr ""
+
+#: inc/setup.php:45
+msgid "Header - Section Menu"
+msgstr ""
+
+#: inc/setup.php:46
+msgid "Header - Filter Pills"
+msgstr ""
+
+#: inc/setup.php:47
+msgid "Sidebar - Primary"
+msgstr ""
+
+#: inc/setup.php:48
+msgid "Sidebar - Friends"
+msgstr ""
+
+#: inc/setup.php:49
+msgid "Sticky Bar - Desktop"
+msgstr ""
+
+#: inc/setup.php:50
+msgid "Sticky Bar - Mobile"
+msgstr ""
+
+#: inc/setup.php:66
+msgid "Gallery Card"
+msgstr ""
+
+#: inc/setup.php:67
+msgid "Video Card"
+msgstr ""
+
+#: inc/setup.php:68
+msgid "Gallery Tile"
+msgstr ""
+
+#: inc/setup.php:69
+msgid "Video Poster"
+msgstr ""
+
+#: inc/sponsors.php:39
+msgid "Feed top"
+msgstr ""
+
+#: inc/sponsors.php:44
+msgid "Show above the cards"
+msgstr ""
+
+#: inc/sponsors.php:51
+msgid "Feed bottom"
+msgstr ""
+
+#: inc/sponsors.php:56
+msgid "Show below the cards"
+msgstr ""
+
+#: inc/sponsors.php:63
+msgid "Top of Post"
+msgstr ""
+
+#: inc/sponsors.php:67
+msgid "Show above the title"
+msgstr ""
+
+#: inc/sponsors.php:75
+msgid "Bottom of Post"
+msgstr ""
+
+#: inc/sponsors.php:79
+msgid "Show below the media"
+msgstr ""
+
+#: inc/sponsors.php:107
+msgid "Badge text"
+msgstr ""
+
+#: inc/sponsors.php:109
+msgid "Small label above the name. Left empty it reads Sponsor."
+msgstr ""
+
+#: inc/sponsors.php:112
+msgid "Description"
+msgstr ""
+
+#: inc/sponsors.php:114
+msgid "A sentence or two of copy beside the name."
+msgstr ""
+
+#: inc/sponsors.php:117
+msgid "Button label"
+msgstr ""
+
+#: inc/sponsors.php:119
+msgid "Left empty it reads Visit sponsor."
+msgstr ""
+
+#: inc/sponsors.php:122
+msgid "Button URL"
+msgstr ""
+
+#: inc/sponsors.php:124
+msgid "Where the button goes. Without one the block renders without a button."
+msgstr ""
+
+#: inc/sponsors.php:137
+#: inc/sponsors.php:147
+#: inc/sponsors.php:148
+#: inc/sponsors.php:322
+msgid "Sponsors"
+msgstr ""
+
+#: inc/sponsors.php:138
+#: inc/sponsors.php:149
+#: inc/sponsors.php:243
+#: template-parts/sponsor-feed.php:27
+#: template-parts/sponsor-single.php:27
+msgid "Sponsor"
+msgstr ""
+
+#: inc/sponsors.php:139
+#: inc/sponsors.php:140
+msgid "Add sponsor"
+msgstr ""
+
+#: inc/sponsors.php:141
+msgid "Edit sponsor"
+msgstr ""
+
+#: inc/sponsors.php:142
+msgid "New sponsor"
+msgstr ""
+
+#: inc/sponsors.php:143
+msgid "View sponsor"
+msgstr ""
+
+#: inc/sponsors.php:144
+msgid "Search sponsors"
+msgstr ""
+
+#: inc/sponsors.php:145
+msgid "No sponsors yet"
+msgstr ""
+
+#: inc/sponsors.php:146
+msgid "No sponsors in the bin"
+msgstr ""
+
+#: inc/sponsors.php:150
+msgid "Sponsor published."
+msgstr ""
+
+#: inc/sponsors.php:151
+msgid "Sponsor updated."
+msgstr ""
+
+#: inc/sponsors.php:152
+msgid "Sponsors list"
+msgstr ""
+
+#: inc/sponsors.php:153
+msgid "Sponsor link"
+msgstr ""
+
+#: inc/sponsors.php:154
+msgid "A link to a sponsor."
+msgstr ""
+
+#: inc/sponsors.php:204
+#, php-format
+msgid "Sponsor #%d"
+msgstr ""
+
+#: inc/sponsors.php:246
+msgid "Visit sponsor"
+msgstr ""
+
+#: inc/sponsors.php:313
+msgid "Sponsor details"
+msgstr ""
+
+#: inc/sponsors.php:455
+msgid "No sponsors have been added yet. Add one under Sponsors and it will appear here."
+msgstr ""
+
+#: inc/sponsors.php:476
+msgid "Uses the default set in Customizer"
+msgstr ""
+
+#: inc/sponsors.php:486
+msgid "Size"
+msgstr ""
+
+#: inc/sponsors.php:490
+msgid "Uses the size set in Customizer"
+msgstr ""
+
+#: inc/template-functions.php:674
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: inc/template-functions.php:922
+msgid "Home"
+msgstr ""
+
+#: inc/template-functions.php:933
+#: template-parts/sidebar/categories.php:16
+#: template-parts/sidebar/categories.php:19
+msgid "Categories"
+msgstr ""
+
+#: inc/template-functions.php:933
+#: template-parts/sidebar/tagcloud.php:19
+msgid "Tags"
+msgstr ""
+
+#: inc/template-functions.php:946
+#: template-parts/header/masthead.php:53
+#: template-parts/hero-search.php:19
+msgid "Search"
+msgstr ""
+
+#: inc/template-functions.php:974
+msgid "404"
+msgstr ""
+
+#: inc/template-tags.php:23
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/template-tags.php:77
+#: inc/template-tags.php:440
+msgid "Pagination"
+msgstr ""
+
+#: inc/template-tags.php:84
+msgid "Previous page"
+msgstr ""
+
+#: inc/template-tags.php:85
+#: inc/template-tags.php:91
+msgid "Prev"
+msgstr ""
+
+#: inc/template-tags.php:126
+msgid "Next page"
+msgstr ""
+
+#: inc/template-tags.php:127
+#: inc/template-tags.php:133
+#: template-parts/content-single.php:94
+msgid "Next"
+msgstr ""
+
+#: inc/template-tags.php:143
+#, php-format
+msgid "page %1$s of %2$s &middot; %3$s items"
+msgstr ""
+
+#: inc/template-tags.php:164
+msgid "views"
+msgstr ""
+
+#: inc/template-tags.php:169
+msgid "likes"
+msgstr ""
+
+#: inc/template-tags.php:278
+#, php-format
+msgid "%s photo"
+msgid_plural "%s photos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-tags.php:297
+#, php-format
+msgid "%s views"
+msgstr ""
+
+#: inc/template-tags.php:317
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-tags.php:367
+msgid "Author"
+msgstr ""
+
+#: inc/template-tags.php:371
+msgid "Moderator"
+msgstr ""
+
+#: inc/template-tags.php:380
+#, php-format
+msgid "%1$s &middot; %2$s"
+msgstr ""
+
+#: inc/template-tags.php:391
+msgid "Awaiting moderation"
+msgstr ""
+
+#: inc/template-tags.php:407
+msgid "Reply"
+msgstr ""
+
+#: inc/template-tags.php:416
+msgid "Edit"
+msgstr ""
+
+#: inc/term-meta.php:34
+msgid "Choose image"
+msgstr ""
+
+#: inc/term-meta.php:37
+msgid "Remove"
+msgstr ""
+
+#: inc/term-meta.php:49
+#: inc/term-meta.php:64
+msgid "Category image"
+msgstr ""
+
+#: inc/term-meta.php:51
+#: inc/term-meta.php:68
+msgid "Used as the tile artwork on the categories page."
+msgstr ""
+
+#: inc/term-meta.php:133
+msgid "Choose a category image"
+msgstr ""
+
+#: inc/term-meta.php:134
+msgid "Use this image"
+msgstr ""
+
+#: inc/term-meta.php:155
+msgid "Pale violet"
+msgstr ""
+
+#: inc/term-meta.php:174
+msgid "Automatic (from slug)"
+msgstr ""
+
+#: inc/term-meta.php:190
+#: inc/term-meta.php:205
+msgid "Category colour"
+msgstr ""
+
+#: inc/term-meta.php:192
+#: inc/term-meta.php:209
+msgid "Tints the category icon, badge and tile. Automatic derives a stable colour from the slug."
+msgstr ""
+
+#: index.php:54
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: search.php:18
+msgid "Results"
+msgstr ""
+
+#: searchform.php:17
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:22
+msgid "Search&hellip;"
+msgstr ""
+
+#: searchform.php:27
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: tag.php:23
+#, php-format
+msgid "Tagged #%s"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Categories Directory"
+msgstr ""
+
+#: template-pages/template-categories.php:50
+msgid "Directory"
+msgstr ""
+
+#: template-pages/template-categories.php:67
+msgid "Browse categories"
+msgstr ""
+
+#: template-parts/category-tile.php:27
+#, php-format
+msgid "%s category"
+msgstr ""
+
+#: template-parts/category-tile.php:56
+#: template-parts/content-card-gallery.php:61
+#: template-parts/gallery-shell.php:90
+msgid "View"
+msgstr ""
+
+#: template-parts/category-tile.php:70
+#, php-format
+msgid "%s set"
+msgid_plural "%s sets"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/category-tile.php:71
+#, php-format
+msgid "%s video"
+msgid_plural "%s videos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/content-card-gallery.php:42
+#: template-parts/content-card-video.php:37
+msgid "Featured"
+msgstr ""
+
+#: template-parts/content-none.php:13
+msgid "Nothing here"
+msgstr ""
+
+#: template-parts/content-none.php:17
+msgid "No posts found"
+msgstr ""
+
+#: template-parts/content-none.php:21
+msgid "There is nothing to show in this view yet."
+msgstr ""
+
+#: template-parts/content-none.php:27
+msgid "Back home"
+msgstr ""
+
+#: template-parts/content-none.php:39
+#: template-parts/suggestions.php:8
+msgid "Try these instead"
+msgstr ""
+
+#: template-parts/content-none.php:40
+msgid "Latest posts"
+msgstr ""
+
+#: template-parts/content-page.php:24
+#, php-format
+msgid "Published %s"
+msgstr ""
+
+#: template-parts/content-page.php:35
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#: template-parts/content-page.php:64
+msgid "Page sections"
+msgstr ""
+
+#: template-parts/content-page.php:64
+#: template-parts/content-single.php:44
+msgid "Pages"
+msgstr ""
+
+#: template-parts/content-page.php:74
+#, php-format
+msgid "Last updated %s"
+msgstr ""
+
+#: template-parts/content-page.php:83
+#: template-parts/content-single.php:66
+msgid "Copy link"
+msgstr ""
+
+#: template-parts/content-page.php:87
+msgid "Print"
+msgstr ""
+
+#: template-parts/content-single.php:44
+msgid "Post pages"
+msgstr ""
+
+#: template-parts/content-single.php:53
+msgid "Tagged"
+msgstr ""
+
+#: template-parts/content-single.php:70
+msgid "Share"
+msgstr ""
+
+#: template-parts/content-single.php:81
+msgid "Post navigation"
+msgstr ""
+
+#: template-parts/content-single.php:85
+msgid "Previous"
+msgstr ""
+
+#: template-parts/footer/bars.php:10
+msgid "Quick links"
+msgstr ""
+
+#: template-parts/footer/bars.php:17
+msgid "Mobile"
+msgstr ""
+
+#: template-parts/gallery-shell.php:25
+#: template-parts/gallery-shell.php:30
+msgid "Gallery"
+msgstr ""
+
+#: template-parts/gallery-shell.php:34
+#, php-format
+msgid "%1$s photos &middot; %2$s"
+msgstr ""
+
+#: template-parts/gallery-shell.php:59
+#, php-format
+msgid "Open image %1$s of %2$s"
+msgstr ""
+
+#: template-parts/gallery-shell.php:104
+#, php-format
+msgid "showing %1$s of %2$s photos"
+msgstr ""
+
+#: template-parts/gallery-shell.php:110
+#, php-format
+msgid "showing %s photo"
+msgid_plural "showing %s photos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/header/masthead.php:16
+msgid "Toggle sidebar"
+msgstr ""
+
+#: template-parts/header/masthead.php:39
+msgid "Sections"
+msgstr ""
+
+#: template-parts/header/pills.php:14
+msgid "Filters"
+msgstr ""
+
+#: template-parts/hero-archive.php:19
+msgid "Gallery archive"
+msgstr ""
+
+#: template-parts/hero-archive.php:19
+msgid "Video archive"
+msgstr ""
+
+#: template-parts/hero-search.php:23
+msgid "Search results"
+msgstr ""
+
+#: template-parts/hero-search.php:31
+#, php-format
+msgid "%1$s result for &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s results for &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/hero-term.php:31
+msgid "Category"
+msgstr ""
+
+#: template-parts/hero-term.php:54
+msgid "Tag"
+msgstr ""
+
+#: template-parts/related-posts.php:43
+msgid "Related galleries"
+msgstr ""
+
+#: template-parts/related-posts.php:43
+msgid "Related videos"
+msgstr ""
+
+#: template-parts/sidebar/friends.php:14
+#: template-parts/sidebar/friends.php:17
+msgid "Friends"
+msgstr ""
+
+#: template-parts/sidebar/primary.php:13
+msgid "Primary"
+msgstr ""
+
+#: template-parts/sidebar/tagcloud.php:16
+msgid "Tag cloud"
+msgstr ""
+
+#: template-parts/video-player.php:38
+msgid "Video player"
+msgstr ""
+
+#: template-parts/video-player.php:43
+msgid "Now playing"
+msgstr ""
+
+#: template-parts/video-player.php:54
+msgid "Download video"
+msgstr ""
+
+#: template-parts/video-player.php:77
+msgid "Seek"
+msgstr ""
+
+#: template-parts/video-player.php:81
+msgid "0% played"
+msgstr ""
+
+#: template-parts/video-player.php:94
+msgid "Playback speed"
+msgstr ""
